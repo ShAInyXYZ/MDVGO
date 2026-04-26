@@ -1,0 +1,12 @@
+[Desktop Entry]
+Name=MD Viewer Go
+GenericName=Markdown Viewer
+Comment=Light, fast, no-bullshit Markdown viewer
+Exec=@BIN@ %F
+Icon=mdvgo
+Terminal=false
+Type=Application
+Categories=Utility;Viewer;TextEditor;
+MimeType=text/markdown;text/x-markdown;text/plain;
+Keywords=markdown;md;viewer;reader;mdvgo;
+StartupNotify=true
